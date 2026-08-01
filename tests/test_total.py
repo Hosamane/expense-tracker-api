@@ -24,4 +24,4 @@ def test_total_expenses(client):
 
     assert response.status_code == 200
 
-    assert response.json()["total"] == 300
+    assert response.json()["total"] == "300"
