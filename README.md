@@ -1,4 +1,4 @@
-# Smart Expense Tracker API
+# Expense Tracker API
 
 ## What I Built
 
@@ -25,11 +25,48 @@ Expenses are stored in a local JSON file (`src/data/expenses.json`), so no exter
 
 ## Installation
 
-Clone the repository and install the dependencies:
+### Prerequisites
+Python 3.13 or later
+
+If uv is not installed, install it using:
+```bash
+pip install uv
+```
+### Verify the installation:
+```bash
+uv --version
+```
+### Clone the Repository
+```bash
+git clone https://github.com/Hosamane/expense-tracker-api.git
+```
+
+Move into the project directory:
+```bash
+cd expense-tracker-api
+```
+
+
+### Activate the Virtual Environment
+
+**Windows (PowerShell)**
+
+```powershell
+.venv\Scripts\Activate
+```
+
+**Linux/macOS**
+
+```bash
+source .venv/bin/activate
+```
+
+## Install Dependencies
 
 ```bash
 uv sync
 ```
+
 
 ---
 
@@ -56,8 +93,11 @@ Execute the automated test suite:
 ```bash
 uv run pytest
 ```
+### Expected output:
+  
+### 6 passed
 
----
+
 
 ## Project Structure
 
